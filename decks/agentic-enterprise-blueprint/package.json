@@ -1,0 +1,17 @@
+{
+  "name": "agentic-enterprise-blueprint",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node ./node_modules/@slidev/cli/bin/slidev.mjs",
+    "build": "node ./node_modules/@slidev/cli/bin/slidev.mjs build",
+    "export": "node ./node_modules/@slidev/cli/bin/slidev.mjs export"
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.3.1",
+    "@slidev/theme-default": "^0.25.0"
+  }
+}
